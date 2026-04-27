@@ -1,0 +1,11 @@
+{
+  "routeId": "strudel-hydra",
+  "runAt": "2026-03-25_03:14:23",
+  "musicImpact": 3,
+  "visualImpact": 4,
+  "codingPresence": 4,
+  "recoveryEase": 3,
+  "setupFriction": 4,
+  "notes": "Launch scripts succeeded, Hydra content fetched successfully, and both web routes returned HTTP 200. Manual synced audiovisual cue trial is still pending.",
+  "blockedBy": ""
+}

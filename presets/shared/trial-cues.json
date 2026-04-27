@@ -1,0 +1,77 @@
+{
+  "projectName": "phaseveil",
+  "version": 1,
+  "routes": [
+    {
+      "id": "strudel",
+      "label": "Strudel",
+      "type": "browser-audio",
+      "launchScript": "scripts/launch-strudel.ps1",
+      "presetPaths": [
+        "presets/strudel/intro-groove.js",
+        "presets/strudel/layer-build.js"
+      ],
+      "notes": "Browser-first live coding route."
+    },
+    {
+      "id": "sonic-pi",
+      "label": "Sonic Pi",
+      "type": "desktop-audio",
+      "launchScript": "scripts/launch-sonic-pi.ps1",
+      "presetPaths": [
+        "presets/sonic-pi/intro-groove.rb",
+        "presets/sonic-pi/layer-build.rb"
+      ],
+      "notes": "Desktop live coding route."
+    },
+    {
+      "id": "strudel-hydra",
+      "label": "Strudel + Hydra",
+      "type": "browser-audiovisual",
+      "launchScript": "scripts/launch-hydra.ps1",
+      "presetPaths": [
+        "presets/strudel/layer-build.js",
+        "presets/hydra/pulse-reactive.js"
+      ],
+      "notes": "Audiovisual route with a separate visual layer."
+    }
+  ],
+  "cues": [
+    {
+      "id": "open",
+      "label": "Open",
+      "durationSeconds": 45,
+      "visibleAction": "Run the base groove and establish immediate movement on screen.",
+      "musicGoal": "Start with a clear pulse or repeating body.",
+      "visualGoal": "Make the system feel alive as soon as playback starts.",
+      "fallbackAction": "Mute to a single layer and restart the groove."
+    },
+    {
+      "id": "layer",
+      "label": "Layer",
+      "durationSeconds": 60,
+      "visibleAction": "Uncomment, unmute, or add new layers in visible blocks.",
+      "musicGoal": "Thicken the texture with an obvious energy jump.",
+      "visualGoal": "Show that editing changes the piece in real time.",
+      "fallbackAction": "Bring in one layer at a time until playback stabilizes."
+    },
+    {
+      "id": "twist",
+      "label": "Twist",
+      "durationSeconds": 45,
+      "visibleAction": "Trigger a structural mutation, break, filter, or scene shift.",
+      "musicGoal": "Create one memorable turn in the piece.",
+      "visualGoal": "Make the edit gesture feel performative.",
+      "fallbackAction": "Return to the previous stable pattern."
+    },
+    {
+      "id": "close",
+      "label": "Close",
+      "durationSeconds": 30,
+      "visibleAction": "Strip back layers and land on a deliberate ending.",
+      "musicGoal": "End with shape instead of a hard cut.",
+      "visualGoal": "Let the final edits read as a closing gesture.",
+      "fallbackAction": "Fade down to the base pulse and stop cleanly."
+    }
+  ]
+}

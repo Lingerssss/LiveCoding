@@ -1,0 +1,11 @@
+{
+  "routeId": "sonic-pi",
+  "runAt": "2026-03-25_03:14:28",
+  "musicImpact": 1,
+  "visualImpact": 2,
+  "codingPresence": 3,
+  "recoveryEase": 1,
+  "setupFriction": 1,
+  "notes": "Launch blocked because Sonic Pi was not found on this machine.",
+  "blockedBy": "sonic_pi_missing"
+}

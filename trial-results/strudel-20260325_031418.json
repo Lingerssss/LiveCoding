@@ -1,0 +1,11 @@
+{
+  "routeId": "strudel",
+  "runAt": "2026-03-25_03:14:18",
+  "musicImpact": 3,
+  "visualImpact": 3,
+  "codingPresence": 4,
+  "recoveryEase": 4,
+  "setupFriction": 5,
+  "notes": "Launch script succeeded and https://strudel.cc/ returned HTTP 200. Manual audio cue trial is still pending.",
+  "blockedBy": ""
+}

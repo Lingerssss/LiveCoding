@@ -1,0 +1,81 @@
+{
+  "projectName": "phaseveil",
+  "version": 1,
+  "storyTheme": "training-camp to distance to reunion",
+  "demoGroups": [
+    {
+      "id": "warm-a",
+      "label": "Warm A",
+      "file": "presets/strudel/demos/warm-a.js",
+      "mood": "warm electronic",
+      "distanceMode": "sparse",
+      "act1Intent": "training camp closeness",
+      "act2Intent": "distance through space and removal",
+      "act3Intent": "steady reunion and warmth",
+      "notes": "Gentle and wedding-friendly."
+    },
+    {
+      "id": "warm-b",
+      "label": "Warm B",
+      "file": "presets/strudel/demos/warm-b.js",
+      "mood": "warm electronic",
+      "distanceMode": "tense",
+      "act1Intent": "training camp closeness",
+      "act2Intent": "distance through tension and pull",
+      "act3Intent": "steady reunion and warmth",
+      "notes": "More emotional pressure in act 2."
+    },
+    {
+      "id": "minimal-a",
+      "label": "Minimal A",
+      "file": "presets/strudel/demos/minimal-a.js",
+      "mood": "minimal pulse",
+      "distanceMode": "sparse",
+      "act1Intent": "small shared pattern begins",
+      "act2Intent": "same cells separated and reduced",
+      "act3Intent": "pattern returns in full alignment",
+      "notes": "Very restrained and pattern-driven."
+    },
+    {
+      "id": "minimal-b",
+      "label": "Minimal B",
+      "file": "presets/strudel/demos/minimal-b.js",
+      "mood": "minimal pulse",
+      "distanceMode": "tense",
+      "act1Intent": "small shared pattern begins",
+      "act2Intent": "same cells become knotted and unstable",
+      "act3Intent": "pattern returns in full alignment",
+      "notes": "Most obviously live-codable."
+    },
+    {
+      "id": "cinematic-a",
+      "label": "Cinematic A",
+      "file": "presets/strudel/demos/cinematic-a.js",
+      "mood": "cinematic electronic",
+      "distanceMode": "sparse",
+      "act1Intent": "slow approach and feeling of wonder",
+      "act2Intent": "distance through long space and echo",
+      "act3Intent": "arrival and grounding",
+      "notes": "Most spacious and floating."
+    },
+    {
+      "id": "cinematic-b",
+      "label": "Cinematic B",
+      "file": "presets/strudel/demos/cinematic-b.js",
+      "mood": "cinematic electronic",
+      "distanceMode": "tense",
+      "act1Intent": "slow approach and feeling of wonder",
+      "act2Intent": "distance as peak tension",
+      "act3Intent": "arrival and grounding",
+      "notes": "Most dramatic act 2."
+    }
+  ],
+  "listeningOrder": [
+    "warm-a",
+    "warm-b",
+    "minimal-a",
+    "minimal-b",
+    "cinematic-a",
+    "cinematic-b"
+  ]
+}
