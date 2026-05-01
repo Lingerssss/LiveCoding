@@ -1,40 +1,50 @@
 // phaseveil / strudel / layer-build
-// Use visible edits and uncommenting to push the performance forward.
+// Push the set forward by uncommenting the bottom layers. Drums use .bank() (tidal-drum-machines).
 
-setcps(0.9)
+setcps(0.88)
 
 stack(
-  s("bd [~ bd] bd [bd ~]")
+  s("<bd [~ bd] bd [bd ~]> <bd ~ ~ bd ~ ~ ~ ~>")
+    .bank("<RolandTR808 RolandTR909>")
     .gain(1.0),
-  s("~ cp ~ cp")
-    .gain(0.82),
-  s("hh*16")
-    .gain(0.18)
-    .speed("[1 1.01 0.99 1]*2")
+  s("<~ cp ~ cp> <~ ~ ~ ~ cp ~ ~ ~>")
+    .bank("RolandTR909")
+    .gain(0.78)
     .room(0.18),
-  note("<c2 c2 eb2 g1>")
-    .s("sawtooth")
-    .gain(0.28)
-    .lpf(sine.range(400, 1400).slow(8))
-    .release(0.18),
-  note("<[c4,eb4,g4] [bb3,d4,g4] [ab3,c4,eb4] [g3,bb3,d4]>")
-    .s("triangle")
-    .gain(0.12)
-    .room(0.45)
-    .size(0.8)
-    .release(0.35)
-// Uncomment for Layer cue:
-// , s("rim ~ rim ~ rim rim ~ ~")
-//     .gain(0.55)
-//     .hpf(1600)
-// Uncomment for more movement:
+  s("hh*16")
+    .bank("RolandTR808")
+    .n("0 1 2 3 0 1 2 3")
+    .gain(0.15)
+    .cut(1)
+    .hpf(6000)
+    .mask("<1 1 1 1 1 1 0 0 1 0 1 0 1 1 0 0>"),
+  note("<c2 ~ eb2 ~ g1 ~ ~ ~>")
+    .s("piano")
+    .gain(0.3)
+    .clip(0.7)
+    .lpf(sine.range(380, 1200).slow(8))
+    .release(0.22),
+  note("<[c4,eb4,g4] ~ [bb3,d4,g4] ~ [ab3,c4,eb4] ~ [g3,bb3,d4] ~>")
+    .s("piano")
+    .gain(0.13)
+    .room(0.42)
+    .size(0.82)
+    .release(0.45)
+// Uncomment for Layer cue (still TR family + space):
+// , s("<rim ~ rim ~> <~ ~ rim ~>")
+//     .bank("RolandTR808")
+//     .gain(0.52)
+//     .hpf(1400)
+// Uncomment for ghost hats + digital rests:
 // , s("hh*32")
-//     .gain(0.1)
-//     .mask("1 0 1 0 1 1 0 1")
-// Uncomment for Twist cue:
-// , note("c5 eb5 g5 bb5")
-//     .s("square")
-//     .gain(0.08)
-//     .lpf(sine.range(900, 2600).slow(6))
+//     .bank("RolandTR909")
+//     .gain(0.09)
+//     .mask("1 0 1 0 1 1 0 1 0 0 1 0 1 0 1 0")
+// Uncomment for Twist cue (short stab, then silence in pattern):
+// , note("<c5 ~ eb5 ~ g5 ~ bb5 ~>")
+//     .s("piano")
+//     .gain(0.09)
+//     .lpf(sine.range(900, 2400).slow(6))
+//     .release(0.12)
 )
-  .clip(0.95)
+  .clip(0.93)

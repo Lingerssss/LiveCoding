@@ -4,6 +4,17 @@
   "storyTheme": "training-camp to distance to reunion",
   "demoGroups": [
     {
+      "id": "wedding-photo-arc-5min",
+      "label": "Wedding photo arc (~5 min)",
+      "file": "presets/strudel/wedding-photo-arc-5min.js",
+      "mood": "C minor / Eb lift, piano + TR drums",
+      "distanceMode": "n/a",
+      "act1Intent": "childhood: sparse piano, gentle rim, teachable patterns",
+      "act2Intent": "growing up: groove enters, drums + harmony",
+      "act3Intent": "life stages: variation, masks, breaths",
+      "notes": "v5 (current): brighter EQ (hpf/lpf), act3 split 10+10+10, 2nd peak = 5-cycle piano solo + 13-cycle dense drums. v4 frozen: wedding-photo-arc-5min.v4.js; older: .v3/.v2/.v1.js. 120 cycles ≈ 300s."
+    },
+    {
       "id": "warm-a",
       "label": "Warm A",
       "file": "presets/strudel/demos/warm-a.js",
@@ -71,6 +82,7 @@
     }
   ],
   "listeningOrder": [
+    "wedding-photo-arc-5min",
     "warm-a",
     "warm-b",
     "minimal-a",

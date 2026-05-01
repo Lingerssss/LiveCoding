@@ -63,6 +63,7 @@ phaseveil/
 - 试听流程：`docs/demo-audition-runbook.md`
 - demo 索引：`presets/shared/story-demo-index.json`
 - demo 目录：`presets/strudel/demos/`
+- **婚礼照片叙事**：`presets/strudel/wedding-photo-arc-5min.js`（**v5**；**v4 冻结**：`wedding-photo-arc-5min.v4.js`；更早见同目录 `.v1`–`.v3`）
 
 ## 后续可能方向
 

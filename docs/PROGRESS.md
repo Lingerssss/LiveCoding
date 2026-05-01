@@ -18,6 +18,8 @@
     - `cinematic-a` / `cinematic-b`
   - Each uses a **three-act** shape: training camp together → pandemic distance (`A` = sparse, `B` = tense) → reunion.
   - **Iteration:** first pass felt **too slow** and had a **buzzy bed** (saw/square + long releases + slowcat stretch). Second pass **raised tempo**, **shortened slowcat**, **removed saw/square**, **shortened releases** and reduced wash.
+- **Wedding slideshow — single consolidated Strudel arc (~5 min)**
+  - `presets/strudel/wedding-photo-arc-5min.js`: **v5** — brighter mix; act3 as `slowcat` 10+10+10; second peak opens with **5-cycle piano solo** then 13-cycle drum burst; **v4** frozen as `wedding-photo-arc-5min.v4.js`.
 - **Docs**
   - `docs/story-arc.md`, `docs/demo-matrix.md`, `docs/demo-audition-runbook.md`
   - `presets/shared/story-demo-index.json`
@@ -34,12 +36,12 @@
 - Combine six demos into **`presets/strudel/demos/all-demos-audition.js`** (or similar) for one-shot listening.
 - Refine **Act 1 vs Act 3** contrast per demo (without reintroducing buzz).
 - Optional: single-window **Strudel + Hydra** shell; **Web MIDI** mapping for KeyLab.
-- Expand chosen direction into a **5–10 minute** performance structure.
+- Expand chosen direction into longer performance structures (see **`wedding-photo-arc-5min.js`** for one ~5 min template).
 
 ## How to try Strudel demos
 
 1. Open [Strudel REPL](https://strudel.cc/).
-2. Paste the contents of one file under `presets/strudel/demos/*.js`.
+2. Paste the contents of one file under `presets/strudel/demos/*.js`, or the consolidated **`presets/strudel/wedding-photo-arc-5min.js`**.
 3. Play / refresh after edits ([getting started](https://strudel.cc/learn/getting-started/)).
 
 ## Repo hygiene
